@@ -17,7 +17,7 @@ This challenge tests your ability to:
 
 ### Step 1: Get the Code
 ```bash
-git clone https://github.com/7ser23/person-detection-challenge.git
+git clone https://github.com/7ser23/person-detection-public.git
 cd person-detection-app
 ```
 
